@@ -109,11 +109,12 @@
 </g>
 <text x="861.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
 <g><animateTransform attributeName="transform" type="rotate" values="-1.5 933.8 290;1.5 933.8 290;-1.5 933.8 290" dur="5.0s" repeatCount="indefinite"/>
-<polyline points="931.2,290.0 931.6,287.9 932.0,285.7 932.5,283.6 933.0,281.5 933.4,279.3 933.9,277.2 934.4,275.1 934.9,272.9 935.4,270.8 935.8,268.7 936.2,266.5 936.7,264.4" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
+<polyline points="931.2,290.0 931.8,286.9 932.4,283.8 933.1,280.8 933.8,277.7 934.5,274.6 935.2,271.5 935.9,268.5 936.5,265.4 937.0,262.3 937.5,259.2 938.0,256.2 938.3,253.1" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
 <ellipse cx="941.7" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 941.7 278.0)"/>
-<circle cx="936.7" cy="264.4" r="4" fill="#6fd3c1"/>
-<ellipse cx="940.7" cy="255.4" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 940.7 255.4)"/>
-<text x="936.7" y="242.4" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">34</text>
+<ellipse cx="929.1" cy="262.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 929.1 262.0)"/>
+<circle cx="938.3" cy="253.1" r="4" fill="#6fd3c1"/>
+<ellipse cx="942.3" cy="244.1" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 942.3 244.1)"/>
+<text x="938.3" y="231.1" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">49</text>
 </g>
 <text x="933.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
 <path d="M0 290 Q 250.0 284 500.0 290 T 1000 290 V 328 Q 1000 340 988 340 H 12 Q 0 340 0 328 Z" fill="#1c2742"/>
