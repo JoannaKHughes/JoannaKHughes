@@ -6,7 +6,6 @@
 <rect x="810" y="16" width="10" height="10" rx="2" fill="#f2a07b"/>
 <text x="825" y="25" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">GitLab</text>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-0.00s" repeatCount="indefinite"/>
-<circle cx="28.0" cy="106.0" r="1.6" fill="#2a3650"/>
 <circle cx="28.0" cy="124.0" r="1.6" fill="#2a3650"/>
 <circle cx="28.0" cy="142.0" r="1.6" fill="#2a3650"/>
 <circle cx="28.0" cy="160.0" r="1.6" fill="#2a3650"/>
@@ -32,7 +31,7 @@
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-0.45s" repeatCount="indefinite"/>
 <circle cx="82.0" cy="52.0" r="1.6" fill="#2a3650"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="83.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="78.6,70.0 74.6,66.3 74.6,73.7"/></g><circle cx="85.8" cy="69.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="83.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="78.6,88.0 74.6,84.3 74.6,91.7"/></g><circle cx="85.8" cy="87.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="83.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="78.6,88.0 74.6,84.3 74.6,91.7"/></g><circle cx="85.8" cy="87.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="83.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="78.6,106.0 74.6,102.3 74.6,109.7"/></g><circle cx="85.8" cy="105.1" r="0.9" fill="#111a2e"/>
 <circle cx="82.0" cy="124.0" r="1.6" fill="#2a3650"/>
 <circle cx="82.0" cy="142.0" r="1.6" fill="#2a3650"/>
@@ -122,7 +121,7 @@
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-1.95s" repeatCount="indefinite"/>
 <circle cx="262.0" cy="52.0" r="1.6" fill="#2a3650"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="263.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="258.6,70.0 254.6,66.3 254.6,73.7"/></g><circle cx="265.8" cy="69.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="263.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="258.6,88.0 254.6,84.3 254.6,91.7"/></g><circle cx="265.8" cy="87.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="263.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="258.6,88.0 254.6,84.3 254.6,91.7"/></g><circle cx="265.8" cy="87.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="263.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="258.6,106.0 254.6,102.3 254.6,109.7"/></g><circle cx="265.8" cy="105.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="263.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="258.6,124.0 254.6,120.3 254.6,127.7"/></g><circle cx="265.8" cy="123.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="263.0" cy="142.0" rx="5.3" ry="3.6"/><polygon points="258.6,142.0 254.6,138.3 254.6,145.7"/></g><circle cx="265.8" cy="141.1" r="0.9" fill="#111a2e"/>
@@ -399,17 +398,17 @@
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="803.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="798.6,160.0 794.6,156.3 794.6,163.7"/></g><circle cx="805.8" cy="159.1" r="0.9" fill="#111a2e"/>
 </g>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-2.60s" repeatCount="indefinite"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="821.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="816.6,52.0 812.6,48.3 812.6,55.7"/></g><circle cx="823.8" cy="51.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="816.6,52.0 812.6,48.3 812.6,55.7"/></g><circle cx="823.8" cy="51.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="816.6,70.0 812.6,66.3 812.6,73.7"/></g><circle cx="823.8" cy="69.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="816.6,88.0 812.6,84.3 812.6,91.7"/></g><circle cx="823.8" cy="87.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="816.6,106.0 812.6,102.3 812.6,109.7"/></g><circle cx="823.8" cy="105.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="816.6,124.0 812.6,120.3 812.6,127.7"/></g><circle cx="823.8" cy="123.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="142.0" rx="5.3" ry="3.6"/><polygon points="816.6,142.0 812.6,138.3 812.6,145.7"/></g><circle cx="823.8" cy="141.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="821.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="816.6,160.0 812.6,156.3 812.6,163.7"/></g><circle cx="823.8" cy="159.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="821.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="816.6,160.0 812.6,156.3 812.6,163.7"/></g><circle cx="823.8" cy="159.1" r="0.9" fill="#111a2e"/>
 </g>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-2.75s" repeatCount="indefinite"/>
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="839.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="834.6,52.0 830.6,48.3 830.6,55.7"/></g><circle cx="841.8" cy="51.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="839.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="834.6,70.0 830.6,66.3 830.6,73.7"/></g><circle cx="841.8" cy="69.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="839.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="834.6,70.0 830.6,66.3 830.6,73.7"/></g><circle cx="841.8" cy="69.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="839.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="834.6,88.0 830.6,84.3 830.6,91.7"/></g><circle cx="841.8" cy="87.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="839.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="834.6,106.0 830.6,102.3 830.6,109.7"/></g><circle cx="841.8" cy="105.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="839.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="834.6,124.0 830.6,120.3 830.6,127.7"/></g><circle cx="841.8" cy="123.1" r="0.9" fill="#111a2e"/>
@@ -428,9 +427,9 @@
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-3.05s" repeatCount="indefinite"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="875.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="870.6,52.0 866.6,48.3 866.6,55.7"/></g><circle cx="877.8" cy="51.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="875.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="870.6,70.0 866.6,66.3 866.6,73.7"/></g><circle cx="877.8" cy="69.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="875.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="870.6,88.0 866.6,84.3 866.6,91.7"/></g><circle cx="877.8" cy="87.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="875.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="870.6,88.0 866.6,84.3 866.6,91.7"/></g><circle cx="877.8" cy="87.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="875.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="870.6,106.0 866.6,102.3 866.6,109.7"/></g><circle cx="877.8" cy="105.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="875.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="870.6,124.0 866.6,120.3 866.6,127.7"/></g><circle cx="877.8" cy="123.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="875.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="870.6,124.0 866.6,120.3 866.6,127.7"/></g><circle cx="877.8" cy="123.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="875.0" cy="142.0" rx="5.3" ry="3.6"/><polygon points="870.6,142.0 866.6,138.3 866.6,145.7"/></g><circle cx="877.8" cy="141.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="0.8"><ellipse cx="875.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="870.6,160.0 866.6,156.3 866.6,163.7"/></g><circle cx="877.8" cy="159.1" r="0.9" fill="#111a2e"/>
 </g>
@@ -441,7 +440,7 @@
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="893.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="888.6,106.0 884.6,102.3 884.6,109.7"/></g><circle cx="895.8" cy="105.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="893.0" cy="124.0" rx="5.3" ry="3.6"/><polygon points="888.6,124.0 884.6,120.3 884.6,127.7"/></g><circle cx="895.8" cy="123.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="893.0" cy="142.0" rx="5.3" ry="3.6"/><polygon points="888.6,142.0 884.6,138.3 884.6,145.7"/></g><circle cx="895.8" cy="141.1" r="0.9" fill="#111a2e"/>
-<g fill="#6fd3c1" opacity="0.8"><ellipse cx="893.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="888.6,160.0 884.6,156.3 884.6,163.7"/></g><circle cx="895.8" cy="159.1" r="0.9" fill="#111a2e"/>
+<g fill="#6fd3c1" opacity="1.0"><ellipse cx="893.0" cy="160.0" rx="5.3" ry="3.6"/><polygon points="888.6,160.0 884.6,156.3 884.6,163.7"/></g><circle cx="895.8" cy="159.1" r="0.9" fill="#111a2e"/>
 </g>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4s" begin="-3.35s" repeatCount="indefinite"/>
 <g fill="#6fd3c1" opacity="0.4"><ellipse cx="911.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="906.6,52.0 902.6,48.3 902.6,55.7"/></g><circle cx="913.8" cy="51.1" r="0.9" fill="#111a2e"/>
@@ -474,6 +473,7 @@
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="965.0" cy="52.0" rx="5.3" ry="3.6"/><polygon points="960.6,52.0 956.6,48.3 956.6,55.7"/></g><circle cx="967.8" cy="51.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="965.0" cy="70.0" rx="5.3" ry="3.6"/><polygon points="960.6,70.0 956.6,66.3 956.6,73.7"/></g><circle cx="967.8" cy="69.1" r="0.9" fill="#111a2e"/>
 <g fill="#6fd3c1" opacity="1.0"><ellipse cx="965.0" cy="88.0" rx="5.3" ry="3.6"/><polygon points="960.6,88.0 956.6,84.3 956.6,91.7"/></g><circle cx="967.8" cy="87.1" r="0.9" fill="#111a2e"/>
-<circle cx="964.0" cy="106.0" r="1.6" fill="#2a3650"/>
+<g fill="#6fd3c1" opacity="0.4"><ellipse cx="965.0" cy="106.0" rx="5.3" ry="3.6"/><polygon points="960.6,106.0 956.6,102.3 956.6,109.7"/></g><circle cx="967.8" cy="105.1" r="0.9" fill="#111a2e"/>
+<circle cx="964.0" cy="124.0" r="1.6" fill="#2a3650"/>
 </g>
 </svg>
