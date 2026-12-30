@@ -109,14 +109,14 @@
 </g>
 <text x="861.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
 <g><animateTransform attributeName="transform" type="rotate" values="-1.5 933.8 290;1.5 933.8 290;-1.5 933.8 290" dur="5.0s" repeatCount="indefinite"/>
-<polyline points="931.2,290.0 932.6,283.3 934.1,276.6 935.6,269.8 936.9,263.1 937.9,256.4 938.6,249.7 938.8,243.0 938.6,236.3 937.9,229.5 936.9,222.8 935.6,216.1 934.1,209.4" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
+<polyline points="931.2,290.0 932.6,283.2 934.1,276.4 935.6,269.7 936.9,262.9 938.0,256.1 938.6,249.3 938.8,242.5 938.6,235.8 937.9,229.0 936.8,222.2 935.4,215.4 933.9,208.6" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
 <ellipse cx="941.7" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 941.7 278.0)"/>
 <ellipse cx="929.1" cy="262.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 929.1 262.0)"/>
 <ellipse cx="946.8" cy="246.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 946.8 246.0)"/>
 <ellipse cx="930.0" cy="230.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 930.0 230.0)"/>
-<circle cx="934.1" cy="209.4" r="4" fill="#6fd3c1"/>
-<ellipse cx="938.1" cy="200.4" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 938.1 200.4)"/>
-<text x="934.1" y="187.4" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">107</text>
+<circle cx="933.9" cy="208.6" r="4" fill="#6fd3c1"/>
+<ellipse cx="937.9" cy="199.6" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 937.9 199.6)"/>
+<text x="933.9" y="186.6" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">108</text>
 </g>
 <text x="933.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
 <path d="M0 290 Q 250.0 284 500.0 290 T 1000 290 V 328 Q 1000 340 988 340 H 12 Q 0 340 0 328 Z" fill="#1c2742"/>
