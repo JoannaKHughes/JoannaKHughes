@@ -7,115 +7,58 @@
 <text x="755" y="27" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">GitHub</text>
 <rect x="806" y="18" width="10" height="10" rx="2" fill="#f2a07b"/>
 <text x="821" y="27" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">GitLab</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-1.5 69.2 290;1.5 69.2 290;-1.5 69.2 290" dur="5.0s" repeatCount="indefinite"/>
-<polyline points="69.2,290.0 69.4,289.2 69.5,288.4 69.7,287.6 69.9,286.7 70.1,285.9 70.3,285.1 70.5,284.3 70.6,283.5 70.8,282.7 71.0,281.8 71.2,281.0 71.3,280.2" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="71.3" cy="280.2" r="4" fill="#6fd3c1"/>
-<ellipse cx="75.3" cy="271.2" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 75.3 271.2)"/>
-<text x="71.3" y="258.2" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">13</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-1.5 66.2 290;1.5 66.2 290;-1.5 66.2 290" dur="5.0s" repeatCount="indefinite"/>
+<line x1="66.2" y1="290" x2="67.9" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="69.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.1 147.5 290;2.1 147.5 290;-2.1 147.5 290" dur="5.7s" repeatCount="indefinite"/>
-<polyline points="151.7,290.0 151.8,289.3 151.9,288.7 151.9,288.0 152.0,287.3 152.1,286.7 152.1,286.0 152.2,285.3 152.2,284.7 152.3,284.0 152.3,283.3 152.4,282.7 152.4,282.0" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="152.4" cy="282.0" r="4" fill="#6fd3c1"/>
-<ellipse cx="156.4" cy="273.0" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 156.4 273.0)"/>
-<text x="152.4" y="260.0" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">9</text>
+<text x="66.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.1 138.5 290;2.1 138.5 290;-2.1 138.5 290" dur="5.7s" repeatCount="indefinite"/>
+<line x1="138.5" y1="290" x2="143.4" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="147.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Feb 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.7 225.8 290;2.7 225.8 290;-2.7 225.8 290" dur="6.4s" repeatCount="indefinite"/>
-<polyline points="230.4,290.0 230.2,288.1 229.9,286.1 229.7,284.2 229.4,282.2 229.1,280.3 228.7,278.3 228.3,276.4 227.9,274.4 227.5,272.5 227.1,270.5 226.7,268.6 226.2,266.6" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="236.6" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 236.6 278.0)"/>
-<circle cx="226.2" cy="266.6" r="4" fill="#6fd3c1"/>
-<ellipse cx="230.2" cy="257.6" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 230.2 257.6)"/>
-<text x="226.2" y="244.6" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">31</text>
+<text x="138.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Feb 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.7 210.8 290;2.7 210.8 290;-2.7 210.8 290" dur="6.4s" repeatCount="indefinite"/>
+<line x1="210.8" y1="290" x2="214.3" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="225.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Mar 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-1.5 304.2 290;1.5 304.2 290;-1.5 304.2 290" dur="7.1s" repeatCount="indefinite"/>
-<polyline points="304.9,290.0 304.6,288.9 304.4,287.9 304.1,286.8 303.9,285.7 303.7,284.7 303.4,283.6 303.2,282.5 302.9,281.5 302.7,280.4 302.5,279.3 302.3,278.3 302.0,277.2" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="302.0" cy="277.2" r="4" fill="#6fd3c1"/>
-<ellipse cx="306.0" cy="268.2" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 306.0 268.2)"/>
-<text x="302.0" y="255.2" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">17</text>
+<text x="210.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Mar 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-1.5 283.1 290;1.5 283.1 290;-1.5 283.1 290" dur="7.1s" repeatCount="indefinite"/>
+<line x1="283.1" y1="290" x2="282.0" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="304.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Apr 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.1 382.5 290;2.1 382.5 290;-2.1 382.5 290" dur="5.0s" repeatCount="indefinite"/>
-<polyline points="378.7,290.0 378.5,288.6 378.3,287.1 378.1,285.7 378.0,284.2 377.9,282.8 377.8,281.3 377.7,279.9 377.6,278.4 377.5,277.0 377.5,275.6 377.5,274.1 377.5,272.7" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="377.5" cy="272.7" r="4" fill="#6fd3c1"/>
-<ellipse cx="381.5" cy="263.7" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 381.5 263.7)"/>
-<text x="377.5" y="250.7" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">23</text>
+<text x="283.1" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Apr 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.1 355.4 290;2.1 355.4 290;-2.1 355.4 290" dur="5.0s" repeatCount="indefinite"/>
+<line x1="355.4" y1="290" x2="350.7" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="382.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">May 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.7 460.8 290;2.7 460.8 290;-2.7 460.8 290" dur="5.7s" repeatCount="indefinite"/>
-<polyline points="456.0,290.0 456.1,289.2 456.1,288.5 456.2,287.7 456.3,287.0 456.4,286.2 456.4,285.5 456.5,284.7 456.6,284.0 456.7,283.2 456.8,282.5 456.9,281.7 457.0,281.0" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="457.0" cy="281.0" r="4" fill="#6fd3c1"/>
-<ellipse cx="461.0" cy="272.0" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 461.0 272.0)"/>
-<text x="457.0" y="259.0" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">12</text>
+<text x="355.4" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">May 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.7 427.7 290;2.7 427.7 290;-2.7 427.7 290" dur="5.7s" repeatCount="indefinite"/>
+<line x1="427.7" y1="290" x2="423.7" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="460.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jun 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-1.5 539.2 290;1.5 539.2 290;-1.5 539.2 290" dur="6.4s" repeatCount="indefinite"/>
-<polyline points="537.8,290.0 538.0,289.1 538.2,288.2 538.4,287.4 538.6,286.5 538.8,285.6 538.9,284.7 539.1,283.8 539.3,283.0 539.5,282.1 539.7,281.2 539.9,280.3 540.1,279.5" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="540.1" cy="279.5" r="4" fill="#6fd3c1"/>
-<ellipse cx="544.1" cy="270.5" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 544.1 270.5)"/>
-<text x="540.1" y="257.5" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">14</text>
+<text x="427.7" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jun 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-1.5 500.0 290;1.5 500.0 290;-1.5 500.0 290" dur="6.4s" repeatCount="indefinite"/>
+<line x1="500.0" y1="290" x2="500.4" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="539.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jul 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.1 617.5 290;2.1 617.5 290;-2.1 617.5 290" dur="7.1s" repeatCount="indefinite"/>
-<polyline points="620.8,290.0 620.9,289.1 621.1,288.2 621.2,287.4 621.3,286.5 621.5,285.6 621.6,284.7 621.7,283.8 621.8,283.0 621.9,282.1 622.0,281.2 622.1,280.3 622.2,279.5" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="622.2" cy="279.5" r="4" fill="#6fd3c1"/>
-<ellipse cx="626.2" cy="270.5" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 626.2 270.5)"/>
-<text x="622.2" y="257.5" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">14</text>
+<text x="500.0" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jul 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.1 572.3 290;2.1 572.3 290;-2.1 572.3 290" dur="7.1s" repeatCount="indefinite"/>
+<line x1="572.3" y1="290" x2="576.7" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="617.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Aug 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.7 695.8 290;2.7 695.8 290;-2.7 695.8 290" dur="5.0s" repeatCount="indefinite"/>
-<polyline points="700.8,290.0 700.7,289.2 700.7,288.4 700.7,287.6 700.6,286.7 700.6,285.9 700.5,285.1 700.4,284.3 700.4,283.5 700.3,282.7 700.2,281.8 700.1,281.0 700.0,280.2" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<circle cx="700.0" cy="280.2" r="4" fill="#6fd3c1"/>
-<ellipse cx="704.0" cy="271.2" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 704.0 271.2)"/>
-<text x="700.0" y="258.2" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">13</text>
+<text x="572.3" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Aug 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.7 644.6 290;2.7 644.6 290;-2.7 644.6 290" dur="5.0s" repeatCount="indefinite"/>
+<line x1="644.6" y1="290" x2="649.0" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="695.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Sep 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-1.5 774.2 290;1.5 774.2 290;-1.5 774.2 290" dur="5.7s" repeatCount="indefinite"/>
-<polyline points="776.2,290.0 772.2,271.7 769.4,253.3 769.8,235.0 773.0,216.7 777.0,198.3 779.1,180.0 778.0,161.7 774.4,143.3 770.6,125.0 769.2,106.7 771.0,88.3 774.9,70.0" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="781.6" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 781.6 278.0)"/>
-<ellipse cx="762.4" cy="262.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 762.4 262.0)"/>
-<ellipse cx="777.2" cy="246.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 777.2 246.0)"/>
-<ellipse cx="762.4" cy="230.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 762.4 230.0)"/>
-<ellipse cx="781.6" cy="214.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 781.6 214.0)"/>
-<ellipse cx="769.1" cy="198.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 769.1 198.0)"/>
-<ellipse cx="787.0" cy="182.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 787.0 182.0)"/>
-<ellipse cx="770.6" cy="166.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 770.6 166.0)"/>
-<ellipse cx="783.9" cy="150.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 783.9 150.0)"/>
-<ellipse cx="764.3" cy="134.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 764.3 134.0)"/>
-<ellipse cx="777.7" cy="118.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 777.7 118.0)"/>
-<ellipse cx="761.3" cy="102.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 761.3 102.0)"/>
-<ellipse cx="779.4" cy="86.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 779.4 86.0)"/>
-<circle cx="774.9" cy="70.0" r="4" fill="#6fd3c1"/>
-<ellipse cx="778.9" cy="61.0" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 778.9 61.0)"/>
-<text x="774.9" y="48.0" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">292</text>
+<text x="644.6" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Sep 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-1.5 716.9 290;1.5 716.9 290;-1.5 716.9 290" dur="5.7s" repeatCount="indefinite"/>
+<line x1="716.9" y1="290" x2="717.2" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="774.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Oct 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.1 852.5 290;2.1 852.5 290;-2.1 852.5 290" dur="6.4s" repeatCount="indefinite"/>
-<polyline points="849.8,290.0 848.3,280.5 847.5,271.0 847.7,261.6 848.8,252.1 850.5,242.6 852.6,233.1 854.7,223.6 856.4,214.2 857.3,204.7 857.4,195.2 856.6,185.7 855.1,176.2" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="856.0" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 856.0 278.0)"/>
-<ellipse cx="839.7" cy="262.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 839.7 262.0)"/>
-<ellipse cx="857.8" cy="246.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 857.8 246.0)"/>
-<ellipse cx="845.3" cy="230.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 845.3 230.0)"/>
-<ellipse cx="864.4" cy="214.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 864.4 214.0)"/>
-<ellipse cx="849.5" cy="198.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 849.5 198.0)"/>
-<circle cx="855.1" cy="176.2" r="4" fill="#6fd3c1"/>
-<ellipse cx="859.1" cy="167.2" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 859.1 167.2)"/>
-<text x="855.1" y="154.2" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">151</text>
+<text x="716.9" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Oct 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.1 789.2 290;2.1 789.2 290;-2.1 789.2 290" dur="6.4s" repeatCount="indefinite"/>
+<line x1="789.2" y1="290" x2="785.2" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="852.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
-<g><animateTransform attributeName="transform" type="rotate" values="-2.7 930.8 290;2.7 930.8 290;-2.7 930.8 290" dur="7.1s" repeatCount="indefinite"/>
-<polyline points="925.8,290.0 926.1,283.2 926.8,276.3 927.9,269.5 929.3,262.6 930.8,255.8 932.3,248.9 933.7,242.1 934.8,235.3 935.6,228.4 935.8,221.6 935.6,214.7 935.0,207.9" fill="none" stroke="#6fd3c1" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="934.6" cy="278.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 934.6 278.0)"/>
-<ellipse cx="921.4" cy="262.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 921.4 262.0)"/>
-<ellipse cx="940.9" cy="246.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 940.9 246.0)"/>
-<ellipse cx="927.4" cy="230.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(30 927.4 230.0)"/>
-<ellipse cx="943.6" cy="214.0" rx="9" ry="3.2" fill="#6fd3c1" opacity="0.8" transform="rotate(-30 943.6 214.0)"/>
-<circle cx="935.0" cy="207.9" r="4" fill="#6fd3c1"/>
-<ellipse cx="939.0" cy="198.9" rx="12" ry="3.5" fill="#6fd3c1" opacity="0.85" transform="rotate(-60 939.0 198.9)"/>
-<text x="935.0" y="185.9" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">109</text>
+<text x="789.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-2.7 861.5 290;2.7 861.5 290;-2.7 861.5 290" dur="7.1s" repeatCount="indefinite"/>
+<line x1="861.5" y1="290" x2="856.9" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
 </g>
-<text x="930.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
+<text x="861.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
+<g><animateTransform attributeName="transform" type="rotate" values="-1.5 933.8 290;1.5 933.8 290;-1.5 933.8 290" dur="5.0s" repeatCount="indefinite"/>
+<line x1="933.8" y1="290" x2="932.8" y2="282.0" stroke="#2a3650" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="933.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 27</text>
 <path d="M0 290 Q 250.0 284 500.0 290 T 1000 290 V 328 Q 1000 340 988 340 H 12 Q 0 340 0 328 Z" fill="#1c2742"/>
 <ellipse cx="30.0" cy="294" rx="7" ry="4" fill="#2a3650"/>
 <ellipse cx="147.5" cy="294" rx="10" ry="4" fill="#2a3650"/>
@@ -126,16 +69,17 @@
 <ellipse cx="735.0" cy="294" rx="7" ry="4" fill="#2a3650"/>
 <ellipse cx="852.5" cy="294" rx="10" ry="4" fill="#2a3650"/>
 <ellipse cx="970.0" cy="294" rx="13" ry="4" fill="#2a3650"/>
-<text x="69.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 26</text>
-<text x="147.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Feb 26</text>
-<text x="225.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Mar 26</text>
-<text x="304.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Apr 26</text>
-<text x="382.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">May 26</text>
-<text x="460.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jun 26</text>
-<text x="539.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jul 26</text>
-<text x="617.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Aug 26</text>
-<text x="695.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Sep 26</text>
-<text x="774.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Oct 26</text>
-<text x="852.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
-<text x="930.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
+<text x="66.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 26</text>
+<text x="138.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Feb 26</text>
+<text x="210.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Mar 26</text>
+<text x="283.1" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Apr 26</text>
+<text x="355.4" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">May 26</text>
+<text x="427.7" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jun 26</text>
+<text x="500.0" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jul 26</text>
+<text x="572.3" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Aug 26</text>
+<text x="644.6" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Sep 26</text>
+<text x="716.9" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Oct 26</text>
+<text x="789.2" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="861.5" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Dec 26</text>
+<text x="933.8" y="322" fill="#8b97ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">Jan 27</text>
 </svg>
